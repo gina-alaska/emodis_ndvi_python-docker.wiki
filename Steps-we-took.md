@@ -1,0 +1,7 @@
+- Create public repos
+- Write docker image
+- Get environments set up on our computers
+- add libraries to docker image
+- make test data set
+- store test data set somewhere public
+-
