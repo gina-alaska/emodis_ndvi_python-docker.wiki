@@ -19,3 +19,10 @@ Ubuntu 16.04
 
 Debian 9.1 (google cloud VM)
 * https://docs.docker.com/engine/installation/linux/docker-ce/debian/#install-using-the-repository
+
+
+### Open Science Grid
+http://osgconnect.net/  
+* Sign up for a personal account
+* Create a project
+* Set up SSH key
