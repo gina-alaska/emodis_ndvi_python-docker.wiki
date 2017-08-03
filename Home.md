@@ -1,6 +1,6 @@
 Welcome to the NDVItoDocker wiki!
 
-Docker development workstation setup notes (rough)
+Docker development workstation setup notes (rough)  
 (courtesy of: https://github.com/Elchin/permamodel_docker/wiki)  
 
 OSX (via brew)
