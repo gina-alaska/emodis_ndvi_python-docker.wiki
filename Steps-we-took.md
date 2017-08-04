@@ -4,7 +4,8 @@
 - Get docker repo to run on our local environments  
 - add pertinent libraries to docker image  
 - make test data set  
-- store test data set somewhere public  
+- store test data set somewhere public 
+- Create DockerHub account 
 - successful test processing of test data  
 
 Still to do:
