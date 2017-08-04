@@ -8,8 +8,9 @@
 - successful test processing of test data  
 
 Still to do:
+- convert IDL code to Python
+- test new Python code
 - load in to Google Compute Cloud  
 - test docker container and processing in Google Compute Cloud  
 - create pull request to OGC team  
 - receive results from OGC processing  
-- convert IDL code to Python  
